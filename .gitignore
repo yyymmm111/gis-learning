@@ -1,0 +1,23 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Node.js
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+venv/
+
+# GIS数据
+*.tif
+*.shp
+*.dbf
+data/
